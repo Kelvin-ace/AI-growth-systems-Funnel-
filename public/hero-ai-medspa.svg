@@ -1,0 +1,138 @@
+<svg width="1200" height="980" viewBox="0 0 1200 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGlow" x1="412" y1="60" x2="783" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9E7FF"/>
+      <stop offset="1" stop-color="#E6F4FF"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="421" y1="218" x2="765" y2="825" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D3D8E6"/>
+      <stop offset="1" stop-color="#8B94B4"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="520" y1="340" x2="649" y2="687" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAEFF9"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="532" y1="275" x2="847" y2="736" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9D4C2"/>
+      <stop offset="1" stop-color="#E9AE90"/>
+    </linearGradient>
+    <linearGradient id="robot" x1="649" y1="350" x2="934" y2="665" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8F9FF"/>
+      <stop offset="1" stop-color="#F1FBFF"/>
+    </linearGradient>
+    <linearGradient id="halo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#CFF8FF"/>
+      <stop offset="1" stop-color="#7BD9FF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#5C83FF" flood-opacity="0.18"/>
+    </filter>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#67D7FF" flood-opacity="0.9"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="980" fill="transparent"/>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="580" cy="865" rx="420" ry="54" fill="#DCE9FE" opacity="0.65"/>
+  </g>
+
+  <g>
+    <ellipse cx="595" cy="340" rx="230" ry="225" fill="url(#bgGlow)" opacity="0.9"/>
+    <path d="M355 707C381 586 427 527 487 504C556 478 621 480 690 501C760 523 815 578 864 702L884 786H322L355 707Z" fill="url(#suit)"/>
+    <path d="M474 320C494 275 525 248 569 232C614 216 665 222 705 247C750 275 779 325 786 385L824 741H450L474 320Z" fill="url(#suit)"/>
+    <path d="M548 333L494 745H664L621 333H548Z" fill="url(#shirt)"/>
+    <path d="M443 715L507 615L563 692L590 761H423L443 715Z" fill="#8DA0C7"/>
+    <path d="M677 715L610 613L555 692L525 761H706L677 715Z" fill="#7485B8"/>
+    <path d="M472 307C500 264 542 239 592 240C649 241 699 271 726 323L734 335L688 365C669 329 644 307 606 298C573 290 532 297 507 319L472 307Z" fill="#2C2E42"/>
+    <path d="M467 343C519 311 565 296 604 298C648 300 687 319 724 348L672 396C650 374 620 360 590 355C553 350 515 360 480 382L467 343Z" fill="#1D2031"/>
+    <path d="M518 360C544 375 564 394 578 423C591 451 592 484 590 506L629 502C634 454 637 420 620 385C608 361 584 340 556 330L518 360Z" fill="#1A1E2D"/>
+    <path d="M637 378C663 390 687 415 697 450C705 477 706 510 702 540L667 534C662 501 662 466 651 440C644 422 632 405 615 392L637 378Z" fill="#1A1E2D"/>
+  </g>
+
+  <g>
+    <ellipse cx="548" cy="342" rx="83" ry="95" fill="url(#skin)"/>
+    <path d="M474 345C491 288 527 262 572 261C620 260 664 288 680 346C698 410 673 488 588 500C518 510 462 452 474 345Z" fill="url(#skin)"/>
+    <path d="M504 449C521 438 539 431 563 429C584 426 604 430 621 442C611 485 600 521 590 555C581 586 554 605 520 603C490 600 470 581 464 553C456 517 477 479 504 449Z" fill="#F5C3A7" opacity="0.7"/>
+    <path d="M491 405C511 380 542 365 581 364C614 363 646 376 664 405C661 425 649 439 630 450C600 468 566 475 531 470C505 466 487 451 477 433C482 425 487 415 491 405Z" fill="#1A1B22"/>
+    <path d="M499 370C518 348 541 338 577 335C606 333 634 340 654 359C637 329 611 307 577 301C540 295 513 311 493 334L499 370Z" fill="#2F1E2A"/>
+    <path d="M496 384C523 363 553 350 591 350C621 350 650 358 671 378C645 399 609 409 572 409C542 409 517 401 496 384Z" fill="#2E2434"/>
+    <path d="M474 436C501 425 535 421 569 422C603 423 632 430 653 448L640 486C612 470 581 463 549 463C518 463 492 470 466 484L474 436Z" fill="#F2B799" opacity="0.8"/>
+    <path d="M505 456C516 468 528 476 548 481C576 489 603 485 622 474C622 507 612 543 565 548C535 551 510 536 500 513C494 496 496 475 505 456Z" fill="#F7D1B8"/>
+    <path d="M510 458C522 464 536 469 551 469C573 469 588 463 605 456C603 486 585 506 557 510C528 514 509 499 510 458Z" fill="#F7D1B8"/>
+    <path d="M503 450C519 443 534 440 551 440C573 440 590 444 610 454C604 463 595 472 580 478C559 487 532 488 512 479C502 474 496 464 503 450Z" fill="#F7CDB2"/>
+    <path d="M492 413C512 399 535 392 566 392C594 392 624 399 644 414C629 425 602 433 567 434C533 434 508 427 492 413Z" fill="#F3C7AF"/>
+    <circle cx="541" cy="420" r="8" fill="#1F2332"/>
+    <circle cx="628" cy="420" r="8" fill="#1F2332"/>
+    <path d="M538 468C552 479 570 484 586 483C599 482 611 476 620 466C617 481 607 496 583 503C565 508 548 504 534 493C530 488 532 474 538 468Z" fill="#F2A7A5"/>
+    <path d="M525 459C548 474 573 475 597 462" stroke="#B7675D" stroke-width="4" stroke-linecap="round"/>
+    <path d="M528 431C535 428 539 425 546 424" stroke="#272D3E" stroke-width="4" stroke-linecap="round"/>
+    <path d="M622 432C622 439 630 445 636 454" stroke="#272D3E" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <path d="M706 247C726 293 738 332 742 375L764 484C772 532 741 580 693 588L624 601C615 532 610 490 608 462L611 249L706 247Z" fill="#F0F5FA" opacity="0.82"/>
+    <path d="M748 683L855 620L908 720L823 770L748 683Z" fill="#D3DBEC"/>
+    <path d="M608 717L835 720L879 814H656L608 717Z" fill="#EDF2FC"/>
+    <path d="M860 624L908 720L970 717L930 611L860 624Z" fill="#C9D4EE"/>
+    <path d="M631 730L734 730L744 772L648 770L631 730Z" fill="#BFCDED"/>
+    <path d="M529 753L641 732L659 775H519L529 753Z" fill="#CAD7F3"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <rect x="760" y="285" width="240" height="170" rx="26" fill="url(#robot)" stroke="#93E9FF" stroke-width="6"/>
+    <rect x="800" y="325" width="164" height="86" rx="42" fill="#EAFBFF"/>
+    <circle cx="840" cy="368" r="26" fill="#9CEBFF"/>
+    <circle cx="918" cy="368" r="26" fill="#9CEBFF"/>
+    <path d="M839 383C853 392 879 392 893 383" stroke="#2C8EDB" stroke-width="8" stroke-linecap="round"/>
+    <path d="M824 345C832 325 853 312 880 312C903 312 920 323 929 343" stroke="#66D9FF" stroke-width="8" stroke-linecap="round"/>
+    <rect x="817" y="441" width="20" height="18" rx="8" fill="#A4EDFF"/>
+    <rect x="860" y="441" width="20" height="18" rx="8" fill="#A4EDFF"/>
+    <path d="M794 472C831 455 894 454 945 473" stroke="#7AD9FF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M774 517C835 460 905 459 972 517" stroke="#A6E8FF" stroke-width="9" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="790" cy="470" r="8" fill="#A7F0FF"/>
+    <circle cx="964" cy="470" r="8" fill="#A7F0FF"/>
+  </g>
+
+  <g>
+    <rect x="224" y="180" width="246" height="130" rx="22" fill="#EAF5FF" stroke="#B7D9FF" stroke-width="3"/>
+    <rect x="244" y="194" width="52" height="52" rx="15" fill="#A3DBFF"/>
+    <path d="M267 216H277V233H268V227H250V236H290V227H277V216H286V207H267V216Z" fill="#2C7EEA"/>
+    <text x="316" y="220" fill="#1F2B52" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">New Booking</text>
+    <text x="316" y="250" fill="#48567F" font-family="Arial, Helvetica, sans-serif" font-size="18">Hydrafacial</text>
+    <text x="316" y="276" fill="#48567F" font-family="Arial, Helvetica, sans-serif" font-size="16">Sat, Aug 30 • 10:00 AM</text>
+    <rect x="250" y="266" width="97" height="30" rx="15" fill="#2C7EEA" opacity="0.14"/>
+    <text x="286" y="285" fill="#1B6CD8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Booked</text>
+  </g>
+
+  <g>
+    <rect x="908" y="148" width="232" height="132" rx="22" fill="#EAF5FF" stroke="#B7D9FF" stroke-width="3"/>
+    <rect x="934" y="174" width="52" height="52" rx="15" fill="#A3DBFF"/>
+    <path d="M944 186H972V196H962V207H953V196H944V186ZM973 188L984 199L973 207V188Z" fill="#2C7EEA"/>
+    <text x="1000" y="195" fill="#1F2B52" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Sending Email</text>
+    <text x="1000" y="227" fill="#48567F" font-family="Arial, Helvetica, sans-serif" font-size="18">Appointment Confirmation</text>
+    <text x="1000" y="251" fill="#48567F" font-family="Arial, Helvetica, sans-serif" font-size="16">See you soon!</text>
+    <circle cx="1110" cy="236" r="13" fill="#5DD397"/>
+    <path d="M1102 235L1108 242L1119 229" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <rect x="950" y="516" width="205" height="220" rx="20" fill="#F5F9FF" stroke="#D4E3FF" stroke-width="3"/>
+    <text x="980" y="552" fill="#1F2B52" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Appointments</text>
+    <line x1="980" y1="572" x2="1118" y2="572" stroke="#D9E7FF"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#1F2B52">
+      <text x="980" y="608" font-size="15" font-weight="700">Today</text>
+      <text x="1055" y="608" font-size="15" font-weight="700">Week</text>
+      <text x="1115" y="608" font-size="15" font-weight="700">Month</text>
+      <text x="980" y="646" font-size="15">9:00 AM</text>
+      <text x="1080" y="646" font-size="15">Consultation</text>
+      <circle cx="1160" cy="640" r="8" fill="#5DD397"/>
+      <path d="M1156 640H1160V644L1164 639L1168 642L1160 651L1153 646L1156 640Z" fill="white"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M400 300C427 257 472 228 521 219L596 205V290C554 278 514 282 475 297C456 304 434 314 400 300Z" fill="#6BD7FF" opacity="0.28"/>
+  </g>
+</svg>
